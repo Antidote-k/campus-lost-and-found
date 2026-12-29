@@ -1,0 +1,776 @@
+{
+  "pages": [
+    {
+      "path": "pages/splash/splash",
+      "style": {
+        "navigationBarTitleText": "启动页",
+        "navigationStyle": "custom"
+      }
+    },
+
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/ai-monitor/ai-monitor",
+      "style": {
+        "navigationBarTitleText": "AI监控",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/monitor-item-detail/monitor-item-detail",
+      "style": {
+        "navigationBarTitleText": "监控物品详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/ai-recognize-result/ai-recognize-result",
+      "style": {
+        "navigationBarTitleText": "AI识别结果",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/upload-success/upload-success",
+      "style": {
+        "navigationBarTitleText": "上传成功",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/upload-confirm/upload-confirm",
+      "style": {
+        "navigationBarTitleText": "上传确认",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/profile/profile",
+      "style": {
+        "navigationBarTitleText": "个人中心",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/dispute/dispute",
+      "style": {
+        "navigationBarTitleText": "争议申诉",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/handover-guide/handover-guide",
+      "style": {
+        "navigationBarTitleText": "交接引导",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/handover-success/handover-success",
+      "style": {
+        "navigationBarTitleText": "交接成功",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/handover-code/handover-code",
+      "style": {
+        "navigationBarTitleText": "交接码",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/handover-rating/handover-rating",
+      "style": {
+        "navigationBarTitleText": "交接评价",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/handover-tracking/handover-tracking",
+      "style": {
+        "navigationBarTitleText": "交接追踪",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/membership-center/membership-center",
+      "style": {
+        "navigationBarTitleText": "会员中心",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/member-expire-popup/member-expire-popup",
+      "style": {
+        "navigationBarTitleText": "会员即将到期",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/membership-plan/membership-plan",
+      "style": {
+        "navigationBarTitleText": "会员套餐",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/membership-guide/membership-guide",
+      "style": {
+        "navigationBarTitleText": "会员引导",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/membership-payment/membership-payment",
+      "style": {
+        "navigationBarTitleText": "会员支付确认",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/fullscreen-image/fullscreen-image",
+      "style": {
+        "navigationBarTitleText": "全屏预览",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/public-pool/public-pool",
+      "style": {
+        "navigationBarTitleText": "公共待认领池",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/public-pool-detail/public-pool-detail",
+      "style": {
+        "navigationBarTitleText": "公共池物品详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/about/about",
+      "style": {
+        "navigationBarTitleText": "关于我们",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/webview/webview",
+      "style": {
+        "navigationBarTitleText": "内嵌网页"
+      }
+    },
+    {
+      "path": "pages/delete-item-confirm/delete-item-confirm",
+      "style": {
+        "navigationBarTitleText": "删除确认",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/match-waiting/match-waiting",
+      "style": {
+        "navigationBarTitleText": "匹配等待",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/match-records/match-records",
+      "style": {
+        "navigationBarTitleText": "匹配记录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/match-record-detail/match-record-detail",
+      "style": {
+        "navigationBarTitleText": "匹配记录详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/match-detail/match-detail",
+      "style": {
+        "navigationBarTitleText": "匹配详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/match-notification/match-notification",
+      "style": {
+        "navigationBarTitleText": "匹配通知",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/discover/discover",
+      "style": {
+        "navigationBarTitleText": "发现页",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/cancel-monitor-confirm/cancel-monitor-confirm",
+      "style": {
+        "navigationBarTitleText": "取消监控确认",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/location-picker/location-picker",
+      "style": {
+        "navigationBarTitleText": "地点选择",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/trace-desc-owner/trace-desc-owner",
+      "style": {
+        "navigationBarTitleText": "失主痕迹描述",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/questionnaire-owner-result/questionnaire-owner-result",
+      "style": {
+        "navigationBarTitleText": "失主自证结果",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/questionnaire-owner/questionnaire-owner",
+      "style": {
+        "navigationBarTitleText": "失主自证问卷",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/directed-match/directed-match",
+      "style": {
+        "navigationBarTitleText": "定向匹配",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/help-feedback/help-feedback",
+      "style": {
+        "navigationBarTitleText": "帮助与反馈",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/membership-payment-yearly/membership-payment-yearly",
+      "style": {
+        "navigationBarTitleText": "年度支付确认",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/onboarding/onboarding",
+      "style": {
+        "navigationBarTitleText": "引导页",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/forget-password/forget-password",
+      "style": {
+        "navigationBarTitleText": "忘记密码",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/handover-thanks/handover-thanks",
+      "style": {
+        "navigationBarTitleText": "感谢信",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/my-items/my-items",
+      "style": {
+        "navigationBarTitleText": "我的物品",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/register-edit/register-edit",
+      "style": {
+        "navigationBarTitleText": "手动编辑",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/register-photo-guide/register-photo-guide",
+      "style": {
+        "navigationBarTitleText": "拍照引导",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/register-camera/register-camera",
+      "style": {
+        "navigationBarTitleText": "拍照相机",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/claim-center/claim-center",
+      "style": {
+        "navigationBarTitleText": "招领中心",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/upload-entry/upload-entry",
+      "style": {
+        "navigationBarTitleText": "拾取上传入口",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/questionnaire-picker/questionnaire-picker",
+      "style": {
+        "navigationBarTitleText": "拾取人答题",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/upload-camera/upload-camera",
+      "style": {
+        "navigationBarTitleText": "拾取拍照",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/upload-record/upload-record",
+      "style": {
+        "navigationBarTitleText": "拾取记录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/trace-invalid/trace-invalid",
+      "style": {
+        "navigationBarTitleText": "描述不合规",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/dispute-submit/dispute-submit",
+      "style": {
+        "navigationBarTitleText": "提交申诉",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/payment-fail/payment-fail",
+      "style": {
+        "navigationBarTitleText": "支付失败",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/membership-result/membership-result",
+      "style": {
+        "navigationBarTitleText": "支付结果",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/payment-timeout/payment-timeout",
+      "style": {
+        "navigationBarTitleText": "支付超时",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/message-empty/message-empty",
+      "style": {
+        "navigationBarTitleText": "暂无消息",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/item-empty/item-empty",
+      "style": {
+        "navigationBarTitleText": "暂无物品",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/membership-payment-monthly/membership-payment-monthly",
+      "style": {
+        "navigationBarTitleText": "月度支付确认",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/mark-lost/mark-lost",
+      "style": {
+        "navigationBarTitleText": "标记丢失",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/mark-lost-success/mark-lost-success",
+      "style": {
+        "navigationBarTitleText": "标记丢失成功",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/register/register",
+      "style": {
+        "navigationBarTitleText": "注册",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/register-success/register-success",
+      "style": {
+        "navigationBarTitleText": "注册成功",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/activity-notification/activity-notification",
+      "style": {
+        "navigationBarTitleText": "活动通知",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/message-center/message-center",
+      "style": {
+        "navigationBarTitleText": "消息中心",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/message-list/message-list",
+      "style": {
+        "navigationBarTitleText": "消息列表",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/message-detail/message-detail",
+      "style": {
+        "navigationBarTitleText": "消息详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/message-settings/message-settings",
+      "style": {
+        "navigationBarTitleText": "消息通知设置",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/register-photo-confirm/register-photo-confirm",
+      "style": {
+        "navigationBarTitleText": "照片确认",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/update-prompt/update-prompt",
+      "style": {
+        "navigationBarTitleText": "版本更新",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/item-claimed/item-claimed",
+      "style": {
+        "navigationBarTitleText": "物品已领取",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/item-sort/item-sort",
+      "style": {
+        "navigationBarTitleText": "物品排序",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/item-search/item-search",
+      "style": {
+        "navigationBarTitleText": "物品搜索",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/item-filter/item-filter",
+      "style": {
+        "navigationBarTitleText": "物品筛选",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/item-detail/item-detail",
+      "style": {
+        "navigationBarTitleText": "物品详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/terms/terms",
+      "style": {
+        "navigationBarTitleText": "用户协议",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/manual-review/manual-review",
+      "style": {
+        "navigationBarTitleText": "图像核验",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/dispute-detail/dispute-detail",
+      "style": {
+        "navigationBarTitleText": "申诉详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/trace-desc/trace-desc",
+      "style": {
+        "navigationBarTitleText": "痕迹描述",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/points-exchange/points-exchange",
+      "style": {
+        "navigationBarTitleText": "积分兑换",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/points-mall/points-mall",
+      "style": {
+        "navigationBarTitleText": "积分商城",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/claim-wait-confirm/claim-wait-confirm",
+      "style": {
+        "navigationBarTitleText": "等待确认",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/level-center/level-center",
+      "style": {
+        "navigationBarTitleText": "等级中心",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/filter-result/filter-result",
+      "style": {
+        "navigationBarTitleText": "筛选结果",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/system-notification/system-notification",
+      "style": {
+        "navigationBarTitleText": "系统通知",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings-cache/settings-cache",
+      "style": {
+        "navigationBarTitleText": "缓存管理",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/item-edit/item-edit",
+      "style": {
+        "navigationBarTitleText": "编辑物品",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/profile-edit/profile-edit",
+      "style": {
+        "navigationBarTitleText": "编辑资料",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/item-draft/item-draft",
+      "style": {
+        "navigationBarTitleText": "草稿箱",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/claim-reminder/claim-reminder",
+      "style": {
+        "navigationBarTitleText": "认领提醒",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/claim-flow/claim-flow",
+      "style": {
+        "navigationBarTitleText": "认领流程",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/claim-verify/claim-verify",
+      "style": {
+        "navigationBarTitleText": "认领验证",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/settings",
+      "style": {
+        "navigationBarTitleText": "设置",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/handover-code-input/handover-code-input",
+      "style": {
+        "navigationBarTitleText": "输入交接码",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/exit-confirm/exit-confirm",
+      "style": {
+        "navigationBarTitleText": "退出确认",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings-notification/settings-notification",
+      "style": {
+        "navigationBarTitleText": "通知设置",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/error-page/error-page",
+      "style": {
+        "navigationBarTitleText": "错误页面",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/questionnaire-loading/questionnaire-loading",
+      "style": {
+        "navigationBarTitleText": "问卷加载中",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/questionnaire-result/questionnaire-result",
+      "style": {
+        "navigationBarTitleText": "问卷结果",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings-privacy/settings-privacy",
+      "style": {
+        "navigationBarTitleText": "隐私设置",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/home/home",
+      "style": {
+        "navigationBarTitleText": "首页",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/verify-fail/verify-fail",
+      "style": {
+        "navigationBarTitleText": "验证未通过",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/verify-pass/verify-pass",
+      "style": {
+        "navigationBarTitleText": "验证通过",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/dev-nav/dev-nav",
+      "style": {
+        "navigationBarTitleText": "页面总览",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "校园失物招领",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#9AA3AE",
+    "selectedColor": "#0ABAB5",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "pages/public-pool/public-pool",
+        "text": "公共池",
+        "iconPath": "static/tabbar/public-pool.png",
+        "selectedIconPath": "static/tabbar/public-pool-active.png"
+      },
+      {
+        "pagePath": "pages/my-items/my-items",
+        "text": "物品",
+        "iconPath": "static/tabbar/items.png",
+        "selectedIconPath": "static/tabbar/items-active.png"
+      },
+      {
+        "pagePath": "pages/message-center/message-center",
+        "text": "消息",
+        "iconPath": "static/tabbar/message.png",
+        "selectedIconPath": "static/tabbar/message-active.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的",
+        "iconPath": "static/tabbar/profile.png",
+        "selectedIconPath": "static/tabbar/profile-active.png"
+      }
+    ]
+  }
+}

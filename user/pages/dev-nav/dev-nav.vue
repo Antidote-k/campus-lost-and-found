@@ -1,0 +1,125 @@
+<template>
+  <view class="nav-root">
+    <view class="nav-title">页面总览（共 {{list.length}} 页）</view>
+    <view class="nav-item" v-for="(item, i) in list" :key="i" @tap="go(item.url)">
+      <text>{{item.title}}</text><text class="arrow">›</text>
+    </view>
+  </view>
+</template>
+
+<script setup>
+const list = [
+  { title: 'AI监控状态', url: '/pages/ai-monitor/ai-monitor' },
+  { title: '监控物品详情', url: '/pages/monitor-item-detail/monitor-item-detail' },
+  { title: 'AI识别结果', url: '/pages/ai-recognize-result/ai-recognize-result' },
+  { title: '上传成功', url: '/pages/upload-success/upload-success' },
+  { title: '上传确认', url: '/pages/upload-confirm/upload-confirm' },
+  { title: '个人中心', url: '/pages/profile/profile' },
+  { title: '争议申诉', url: '/pages/dispute/dispute' },
+  { title: '交接引导', url: '/pages/handover-guide/handover-guide' },
+  { title: '交接成功', url: '/pages/handover-success/handover-success' },
+  { title: '交接码', url: '/pages/handover-code/handover-code' },
+  { title: '交接评价', url: '/pages/handover-rating/handover-rating' },
+  { title: '交接追踪', url: '/pages/handover-tracking/handover-tracking' },
+  { title: '会员中心', url: '/pages/membership-center/membership-center' },
+  { title: '会员即将到期', url: '/pages/member-expire-popup/member-expire-popup' },
+  { title: '会员套餐', url: '/pages/membership-plan/membership-plan' },
+  { title: '会员引导', url: '/pages/membership-guide/membership-guide' },
+  { title: '会员支付确认', url: '/pages/membership-payment/membership-payment' },
+  { title: '全屏预览', url: '/pages/fullscreen-image/fullscreen-image' },
+  { title: '公共待认领池', url: '/pages/public-pool/public-pool' },
+  { title: '公共池物品详情', url: '/pages/public-pool-detail/public-pool-detail' },
+  { title: '关于我们', url: '/pages/about/about' },
+  { title: '内嵌网页', url: '/pages/webview/webview' },
+  { title: '删除确认', url: '/pages/delete-item-confirm/delete-item-confirm' },
+  { title: '匹配等待', url: '/pages/match-waiting/match-waiting' },
+  { title: '匹配记录', url: '/pages/match-records/match-records' },
+  { title: '匹配记录详情', url: '/pages/match-record-detail/match-record-detail' },
+  { title: '匹配详情', url: '/pages/match-detail/match-detail' },
+  { title: '匹配通知', url: '/pages/match-notification/match-notification' },
+  { title: '物品管理（原发现）', url: '/pages/discover/discover' },
+  { title: '取消监控确认', url: '/pages/cancel-monitor-confirm/cancel-monitor-confirm' },
+  { title: '启动页', url: '/pages/splash/splash' },
+  { title: '地点选择', url: '/pages/location-picker/location-picker' },
+  { title: '失主痕迹描述', url: '/pages/trace-desc-owner/trace-desc-owner' },
+  { title: '失主自证结果', url: '/pages/questionnaire-owner-result/questionnaire-owner-result' },
+  { title: '失主自证问卷', url: '/pages/questionnaire-owner/questionnaire-owner' },
+  { title: '定向匹配', url: '/pages/directed-match/directed-match' },
+  { title: '帮助与反馈', url: '/pages/help-feedback/help-feedback' },
+  { title: '年度支付确认', url: '/pages/membership-payment-yearly/membership-payment-yearly' },
+  { title: '引导页', url: '/pages/onboarding/onboarding' },
+  { title: '忘记密码', url: '/pages/forget-password/forget-password' },
+  { title: '感谢信', url: '/pages/handover-thanks/handover-thanks' },
+  { title: '我的物品', url: '/pages/my-items/my-items' },
+  { title: '手动编辑', url: '/pages/register-edit/register-edit' },
+  { title: '拍照引导', url: '/pages/register-photo-guide/register-photo-guide' },
+  { title: '拍照相机', url: '/pages/register-camera/register-camera' },
+  { title: '招领中心', url: '/pages/claim-center/claim-center' },
+  { title: '拾取上传入口', url: '/pages/upload-entry/upload-entry' },
+  { title: '拾取人答题', url: '/pages/questionnaire-picker/questionnaire-picker' },
+  { title: '拾取拍照', url: '/pages/upload-camera/upload-camera' },
+  { title: '拾取记录', url: '/pages/upload-record/upload-record' },
+  { title: '描述不合规', url: '/pages/trace-invalid/trace-invalid' },
+  { title: '提交申诉', url: '/pages/dispute-submit/dispute-submit' },
+  { title: '支付失败', url: '/pages/payment-fail/payment-fail' },
+  { title: '支付结果', url: '/pages/membership-result/membership-result' },
+  { title: '支付超时', url: '/pages/payment-timeout/payment-timeout' },
+  { title: '暂无消息', url: '/pages/message-empty/message-empty' },
+  { title: '暂无物品', url: '/pages/item-empty/item-empty' },
+  { title: '月度支付确认', url: '/pages/membership-payment-monthly/membership-payment-monthly' },
+  { title: '标记丢失', url: '/pages/mark-lost/mark-lost' },
+  { title: '标记丢失成功', url: '/pages/mark-lost-success/mark-lost-success' },
+  { title: '注册', url: '/pages/register/register' },
+  { title: '注册成功', url: '/pages/register-success/register-success' },
+  { title: '活动通知', url: '/pages/activity-notification/activity-notification' },
+  { title: '消息中心', url: '/pages/message-center/message-center' },
+  { title: '消息列表', url: '/pages/message-list/message-list' },
+  { title: '消息详情', url: '/pages/message-detail/message-detail' },
+  { title: '消息通知设置', url: '/pages/message-settings/message-settings' },
+  { title: '照片确认', url: '/pages/register-photo-confirm/register-photo-confirm' },
+  { title: '版本更新', url: '/pages/update-prompt/update-prompt' },
+  { title: '物品已领取', url: '/pages/item-claimed/item-claimed' },
+  { title: '物品排序', url: '/pages/item-sort/item-sort' },
+  { title: '物品搜索', url: '/pages/item-search/item-search' },
+  { title: '物品筛选', url: '/pages/item-filter/item-filter' },
+  { title: '物品详情', url: '/pages/item-detail/item-detail' },
+  { title: '用户协议', url: '/pages/terms/terms' },
+  { title: '申诉详情', url: '/pages/dispute-detail/dispute-detail' },
+  { title: '痕迹描述', url: '/pages/trace-desc/trace-desc' },
+  { title: '登录', url: '/pages/login/login' },
+  { title: '积分兑换', url: '/pages/points-exchange/points-exchange' },
+  { title: '积分商城', url: '/pages/points-mall/points-mall' },
+  { title: '等待确认', url: '/pages/claim-wait-confirm/claim-wait-confirm' },
+  { title: '等级中心', url: '/pages/level-center/level-center' },
+  { title: '筛选结果', url: '/pages/filter-result/filter-result' },
+  { title: '系统通知', url: '/pages/system-notification/system-notification' },
+  { title: '缓存管理', url: '/pages/settings-cache/settings-cache' },
+  { title: '编辑物品', url: '/pages/item-edit/item-edit' },
+  { title: '编辑资料', url: '/pages/profile-edit/profile-edit' },
+  { title: '草稿箱', url: '/pages/item-draft/item-draft' },
+  { title: '认领提醒', url: '/pages/claim-reminder/claim-reminder' },
+  { title: '认领流程', url: '/pages/claim-flow/claim-flow' },
+  { title: '认领验证', url: '/pages/claim-verify/claim-verify' },
+  { title: '设置', url: '/pages/settings/settings' },
+  { title: '输入交接码', url: '/pages/handover-code-input/handover-code-input' },
+  { title: '退出确认', url: '/pages/exit-confirm/exit-confirm' },
+  { title: '通知设置', url: '/pages/settings-notification/settings-notification' },
+  { title: '错误页面', url: '/pages/error-page/error-page' },
+  { title: '问卷加载中', url: '/pages/questionnaire-loading/questionnaire-loading' },
+  { title: '问卷结果', url: '/pages/questionnaire-result/questionnaire-result' },
+  { title: '隐私设置', url: '/pages/settings-privacy/settings-privacy' },
+  { title: '首页', url: '/pages/home/home' },
+  { title: '验证未通过', url: '/pages/verify-fail/verify-fail' },
+  { title: '验证通过', url: '/pages/verify-pass/verify-pass' }
+];
+const go = (url) => { uni.navigateTo({ url }); };
+</script>
+
+<style scoped>
+.nav-root { padding: 32rpx; background: #F7F9FA; min-height: 100vh; }
+.nav-title { font-size: 32rpx; font-weight: 700; margin-bottom: 24rpx; color: #1A202C; }
+.nav-item { display: flex; justify-content: space-between; align-items: center;
+  padding: 28rpx 24rpx; background: #FFF; border-radius: 12rpx; margin-bottom: 12rpx; }
+.nav-item text { font-size: 28rpx; color: #2D3748; }
+.arrow { color: #CDD3D9; }
+</style>

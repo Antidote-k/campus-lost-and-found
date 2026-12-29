@@ -1,0 +1,136 @@
+/* =========================================================
+   全局样式层 · 清新校园风 + 简约科技风
+   作用：在不逐页改写的前提下，为全站提供统一质感。
+   页面自身 scoped 样式优先级更高，本文件只做"底"与"通用件"。
+   ========================================================= */
+
+/* —— 页面根：柔和清新渐变底（替代纯灰，更有空气感）—— */
+page {
+  background: var(--grad-fresh);
+  min-height: 100vh;
+  font-family: var(--campus-font-body);
+  color: var(--campus-foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* —— 安全区：自定义导航页内容不被刘海/状态栏遮挡 —— */
+.safe-top {
+  padding-top: calc(env(safe-area-inset-top) + 8px);
+}
+.safe-bottom {
+  padding-bottom: calc(env(safe-area-inset-bottom) + 12px);
+}
+
+/* —— 通用：玻璃卡片（简约科技风核心件）—— */
+.glass-card {
+  background: var(--glass-strong);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--sh-card);
+}
+
+/* —— 通用：柔和投影卡片（替代硬阴影）—— */
+.soft-card {
+  background: var(--campus-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--sh-soft);
+}
+
+/* —— 通用：主色渐变按钮（科技感立体）—— */
+.btn-gradient {
+  background: var(--grad-primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-md);
+  box-shadow: 0 8px 20px rgba(10, 186, 181, 0.28);
+  font-weight: 600;
+}
+/* 移动端 :active 伪类兼容性较差，建议使用 uni-app 的 hover-class 属性替代。
+   以下样式仅在有 hover 能力的设备（桌面端/外接鼠标）生效。 */
+@media (hover: hover) {
+  .btn-gradient:active {
+    filter: brightness(0.96);
+    transform: translateY(1px);
+  }
+}
+
+/* —— 通用：文字渐变标题 —— */
+.text-gradient {
+  color: var(--campus-primary, #0ABAB5); /* fallback */
+}
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .text-gradient {
+    background: var(--text-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+/* —— 通用：细分隔线（科技风 hairline）—— */
+.hairline {
+  height: 1px;
+  background: var(--hairline);
+  border: none;
+}
+
+/* —— 通用：数据/编号等宽数字（科技风细节）—— */
+.mono {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+  letter-spacing: 0.02em;
+}
+
+/* —— 通用：桌面预览居中容器（手机宽度，两侧留白）—— */
+.page-shell {
+  position: relative;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+/* —— 通用：氛围光晕（清新校园风的空气感来源）—— */
+/* 低端设备建议移除 filter: blur 或降低半径以提升性能 */
+.ambient {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  will-change: filter; /* 提示浏览器优化模糊渲染 */
+  opacity: 0.5;
+  pointer-events: none;
+  z-index: 0;
+}
+.ambient--teal {
+  width: 260px; height: 260px;
+  background: radial-gradient(circle, rgba(10,186,181,0.35), transparent 70%);
+  top: -80px; right: -60px;
+}
+.ambient--mint {
+  width: 220px; height: 220px;
+  background: radial-gradient(circle, rgba(110,231,225,0.30), transparent 70%);
+  bottom: 80px; left: -70px;
+}
+
+/* —— 通用：装饰性分区标题（简约科技风）—— */
+.fresh-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 18px 12px;
+}
+.fresh-section-title__text {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--campus-foreground);
+  letter-spacing: -0.01em;
+}
+.fresh-section-title__more {
+  font-size: 13px;
+  color: var(--campus-primary);
+  font-weight: 500;
+}
